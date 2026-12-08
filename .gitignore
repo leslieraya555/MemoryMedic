@@ -13,3 +13,5 @@ data/sedVGWL8W
 .github/ci.yml
 
 data/demo_*/
+/build-clockfixed/
+/build-verified/
